@@ -1,13 +1,16 @@
 /* 
- * Project myProject
- * Author: Your Name
- * Date: 
+ * Project testing AS7341
+ * Author: Kenneth Kinderwater
+ * Date: 8-5-25
  * For comprehensive documentation and examples, please visit:
  * https://docs.particle.io/firmware/best-practices/firmware-template/
  */
 
 // Include Particle Device OS APIs
 #include "Particle.h"
+#include "Adafruit_AS7341.h"
+
+Adafruit_AS7341 LightSensor;
 
 // Let Device OS manage the connection to the Particle Cloud
 SYSTEM_MODE(AUTOMATIC);
